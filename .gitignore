@@ -1,0 +1,3 @@
+# Python bytecode caches are local noise; the entry is just source.
+__pycache__/
+*.pyc
